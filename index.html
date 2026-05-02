@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Student Performance Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Enter Roll Number of B.Tech Student</h2>
+    <div class="input-section">
+      <input type="text" id="rollInput" placeholder="123456" />
+      <button onclick="generateDashboard()">Submit</button>
+    </div>
+
+    <div id="dashboard" style="display: none">
+      <div class="student-info">
+        <h3>Student Details</h3>
+        <p><strong>Name:</strong> John Doe</p>
+        <p><strong>Roll Number:</strong> <span id="displayRoll"></span></p>
+        <p><strong>Course:</strong> B.Tech</p>
+        <p><strong>Year of Joining:</strong> 2018</p>
+      </div>
+
+      <!-- This grid will hold the 8 semester tables -->
+      <div class="semester-grid" id="semesterGrid"></div>
+
+      <hr />
+
+      <div class="overall-performance">
+        <h3>Overall Performance</h3>
+        <p>Total Average Marks: <span id="totalAvg"></span></p>
+        <p>Highest Marks: <span id="overallHigh"></span></p>
+        <p>Lowest Marks: <span id="overallLow"></span></p>
+        <p>Final Grade: <span id="finalGrade"></span></p>
+      </div>
+
+      <div class="completion-date">
+        <h3>Completion Date</h3>
+        <p>Expected Completion Date: May, 2022</p>
+        <h3>Time Elapsed Since Completion</h3>
+        <p id="timeElapsed"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
